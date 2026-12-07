@@ -16,11 +16,12 @@ A log of exercises covering core data manipulation, cleaning, and preprocessing 
 │   ├── Numpy array basics.py
 │   ├── Numpy project 1 - removing anomalies in standard normally distrubuted dataset.py
 │   └── Numpy project 2 - removing anomalies in exponentional dataset.py
-├── Pandas basics.ipynb                                 # DataFrame indexing and basic manipulation
-├── Project 1 - adding, removing and filtering.ipynb    # .assign(), .insert(), .at, boolean filtering
-├── Project 2 - Data Cleaning with NaNs.ipynb           # Handling nulls (.fillna), dropping rows, groupby
-├── Project 3 - merging and vectorisation.ipynb         # Table merges, conditional logic (np.select)
-├── Project 4 - mapping + exporting.ipynb               # String cleaning, label mapping (.map), TSV parsing
-├── Project 5 - Pandas summary.ipynb                    # End-to-end event log cleaning and ML array export
-└── Data files: orders.csv, Adjusted orders.csv, raw_trials.csv, subjects.tsv, experiment_events.tsv
+├── Pandas/
+│   ├── Pandas basics.ipynb                                 # DataFrame indexing and basic manipulation
+│   ├── Project 1 - adding, removing and filtering.ipynb    # .assign(), .insert(), .at, boolean filtering
+│   ├── Project 2 - Data Cleaning with NaNs.ipynb           # Handling nulls (.fillna), dropping rows, groupby
+│   ├── Project 3 - merging and vectorisation.ipynb         # Table merges, conditional logic (np.select)
+│   ├── Project 4 - mapping + exporting.ipynb               # String cleaning, label mapping (.map), TSV parsing
+│   ├── Project 5 - Pandas summary.ipynb                    # End-to-end event log cleaning and ML array export
+│   └── Data files: orders.csv, Adjusted orders.csv, raw_trials.csv, subjects.tsv, experiment_events.tsv
 ```
